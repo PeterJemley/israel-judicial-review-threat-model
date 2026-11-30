@@ -14,7 +14,8 @@
 - **Gaps.**
   - The 2021 judgment itself was not read.
   - The Israel Democracy Institute's analysis and survey, and the Pew Research Center survey, are known here only as the report describes them.
-  - The new bill did not yet appear in the Knesset's open data when read. The list of the 26th Knesset's bills then held 154 bills, last updated on 18 November.
+  - The new bill did not yet appear in the Knesset's open data when read on 19 November. The list of the 26th Knesset's bills then held 154 bills, last updated on 18 November.
+  - Nor did it appear on 30 November, when the list held 541 bills, last updated that day: none is titled as an amendment to the Law of Return. The check was by title. `[attested: Knesset open data, bills of the 26th Knesset, read 30 November]`
 
 ## 1. What the bill would do
 
@@ -82,3 +83,7 @@ None of these points is applied, and none is tested.
 
 - Whether the bill appears in the Knesset's records, and whether it is brought to a preliminary reading.
 - Whether any party in the bloc now leading the Knesset, or any party a new government would need, supports it.
+- **30 November 2026.**
+  - The bill still did not appear in the Knesset's records, judged by title (see Gaps above). `[attested: Knesset open data]`
+  - A related bill does appear: "Population Registry (Amendment – definition of a Jew)" (this note's rendering of the Hebrew title). It is a private bill sponsored by two members of United Torah Judaism, Meir Porush and Elyakim Stark (this note's transliteration), laid on the table for a preliminary reading. `[attested: Knesset open data, bill 2245722, its sponsors and their factions]`
+  - Only its title was read. What it would change is not known here.

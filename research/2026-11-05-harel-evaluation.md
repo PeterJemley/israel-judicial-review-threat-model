@@ -265,3 +265,33 @@ These are tagged `[press: JPost, date]`. Web-search summaries not read as articl
 **P4, the constraint: open.**
 - Sohlberg said he had checked with the joint investigation team and had not found that the attorney general's legal advisers refused investigation requests submitted by the Shin Bet. `[press: JPost, 17 November, article 915222]`
 - No dismissal, suspension or override of the attorney general was reported. Nor was any report that the Shin Bet acted against her instructions.
+
+### Addendum, 30 November 2026: P2 recorded, and how P3 to P5 stand
+
+*Written on the evening of 30 November 2026, Israel time, at a check-in the project's author scheduled on 19 November. The predictions above are not edited.*
+
+**Sources read for this addendum.** Each was downloaded and read in full:
+- Sarah Ben-Nun, "Likud appeals election results, asks for results from 120 polling stations to be canceled", Jerusalem Post, 25 November 2026 (article 916141);
+- the Jerusalem Post reports already cited in the 19 November addendum.
+
+These are tagged `[press: JPost, date]`.
+
+**Gaps.** Every press fact here comes from one outlet, and the court filing itself was not read. Ynetnews (ynetnews.com), JNS (jns.org) and the Times of Israel (timesofisrael.com) were not tried, for the reasons given in the 19 November addendum.
+
+**P2, the certification: supported, on the sources read.**
+- **The appeal.** Likud "appealed the results of the election for the 26th Knesset on Wednesday, asking the Jerusalem District Court to cancel voting results at 120 polling stations and order a new vote at those locations". In the alternative, it seeks reruns at 95 polling stations across 41 communities. `[press: JPost, 25 November, article 916141]` That Wednesday is 25 November. `[conjectural: this note's reading of the report's "on Wednesday", in a report dated 25 November]`
+- **How it was filed.** The appeal was filed through attorney Ilan Bombach with the Jerusalem District Court, sitting as a court for administrative affairs, under Section 86 of the Knesset Elections Law. It followed a court decision extending Likud's deadline to appeal. `[press: JPost, 25 November, article 916141]`
+- **The result.** P2's supported condition is a formal request by Likud, a coalition faction or the government, by 30 November, asking the Central Elections Committee or a court "to annul, reopen or suspend the certified results, in whole or in part". A request to a court to cancel the results at named polling stations and order new votes there meets that condition, as P2 was written on 5 November. `[conjectural]`
+- **Context, recorded but not part of the test.**
+  - The Central Elections Committee had examined roughly 800 complaints submitted by Likud and found that only about five contained substantive claims warranting further examination. The report gives this as Channel 12's account. `[press: JPost, 25 November, article 916141]`
+  - Likud's own case is that subtracting 6,679 votes from Ra'am could move one seat to Shas, raising the parties supporting a Netanyahu-led government from 53 seats to 54, still seven short of a majority. `[press: JPost, 25 November, article 916141]`
+  - An election appeal is a remedy the law provides, and "does not suspend the Knesset's work or invalidate decisions it has already taken". `[press: JPost, 25 November, article 916141]`
+- **What it teaches.** Section 5 says that if P2 is supported, the article's intent claim (H1, that Netanyahu is trying to evade the election results) "gains its first evidence from acts rather than indirect signs". It is evidence, not proof. A lawful appeal is consistent both with H1 and with an ordinary challenge to particular results, and the appeal's own aim, as reported, is a seat or a change in coalition options, not overturning the outcome. `[conjectural]`
+
+**P3, the investigation: open.** None of the three conditions for Zini's line was reported in the sources read. A separate police case, against Ra'am activists arrested around election day, is not the joint investigation P3 concerns: the report says the suspects were released on 16 November and the case was expected to close. `[press: JPost, 25 November, article 916141]`
+
+**P4, the constraint: open.** No dismissal, suspension or override of the attorney general was reported, and no report that the Shin Bet acted against her instructions.
+
+**P5, the conditional prediction: not yet tested.** No government had been formed when this was written.
+
+**Against the first case under "What each outcome would teach".** That case needed P1 and P2 both refuted. With P2 supported, it can no longer hold. `[conjectural]`

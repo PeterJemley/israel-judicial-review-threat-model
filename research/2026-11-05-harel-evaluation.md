@@ -337,3 +337,33 @@ The four November reports were not among those read for the earlier addenda. The
 - **The Shin Bet chief.** Sources told the Jerusalem Post on 7 December that Eisenkot wants to replace the Shin Bet chief, David Zini, and the Mossad chief, Roman Gofman. In closed conversations he is reported to have said of both: "they are not suited for their roles". An official spokesperson denied that Eisenkot was currently thinking about or working on the issue, but "did not deny that the thrust of the story might be true". Yashar said it would not comment on rumors about appointments. `[press, anonymous: JPost, 7 December, article 917387]` By this note's rule, a claim from unnamed sources is a lead until a second outlet or an official record confirms it.
 - **Does this government count?** P5 concerns a government the opposition forms "without Netanyahu's coalition". The new government is to include UTJ, which the report calls "a key coalition partner of Netanyahu and a longtime member of his bloc". `[press: JPost, 9 December, article 917592]` The 10 November addendum implicitly treated a government formed by Eisenkot as the one that would test P5. This addendum follows that reading, and the question is put to the project's author. `[conjectural]`
 - **The window.** If the government is sworn in on 10 December, P5's 60 days run to 8 February 2027. `[conjectural]`
+
+### Addendum, 13 December 2026: the new government sworn in, and P5's window opened
+
+*Written on 13 December 2026 at the project author's request. The predictions above are not edited. P3 and P4 resolve on 31 December, and a check-in is set for that day.*
+
+**Sources read for this addendum.**
+- The Knesset's open data, read on 13 December: plenum session 2248120, plenum vote 46858 and its results, faction membership, and the government positions held from 10 December. Tagged `[attested: Knesset open data]`.
+- Two Jerusalem Post reports, each downloaded and read in full: Keshet Neev, 10 December (article 917786), and Yonah Jeremy Bob, 12 December (article 917943). Tagged `[press: JPost, date]`, or `[press, anonymous: JPost, date]` where the report rests on unnamed sources.
+
+**Gaps.** The press facts come from one outlet, as before. No report on the joint investigation or on Likud's election appeal dated after 30 November was found. `[search-lead]`
+
+**The swearing-in.**
+- The plenum session opened on 10 December at 17:30. At 22:02 the Knesset voted, by named vote, "to accept the prime minister's announcement" on forming the government (this note's rendering of the Hebrew). The result was 58 for, 50 against, and 11 abstaining. `[attested: Knesset open data, plenum session 2248120, plenum vote 46858 and its results]`
+- The record lists Gadi Eisenkot as prime minister of the 38th government from 10 December. `[attested: Knesset open data, government positions from 10 December]` The report says he "was sworn in as Israel's 15th prime minister on Thursday". `[press: JPost, 10 December, article 917786]`
+- **The vote by faction, as the record lists factions on 10 December.**
+  - For: Yashar 20, B'Yachad 11, Ra'am 8, the Democrats 8, Yisrael Beytenu 6 and UTJ 5.
+  - Against: Likud 26, Otzma Yehudit 7, Shas 6, Religious Zionism 5, and one member each of Yashar, B'Yachad, Yisrael Beytenu and Zehut, and two of UTJ.
+  - Abstaining: the Joint List's 11.
+
+  `[attested: Knesset open data, plenum vote 46858 and faction membership]` The record's faction list does not show the six B'Yachad members who, by the reports, left Bennett and joined Yashar. `[conjectural]`
+- The members of governing parties who voted against were Naftali Bennett, Elyasaf Peretz, Sharon Sharabi, Meir Porush and Elyakim Stark (this note's transliterations). `[attested: Knesset open data, plenum vote 46858]` The report names the same five. `[press: JPost, 10 December, article 917786]`
+- **Were Ra'am's votes needed?** On the votes as cast, without Ra'am's eight votes for, the count would have been 50 to 50. `[conjectural: arithmetic on the record]` The report calls it "a minority government, falling short of an outright majority of 61 seats". `[press: JPost, 10 December, article 917786]`
+- **One discrepancy.** The report says "Twelve MKs abstained" and that Likud's Nir Barkat abstained. The record has 11 abstentions, all from the Joint List, and no entry for Barkat. `[attested: Knesset open data, plenum vote 46858]` `[press: JPost, 10 December, article 917786]` This note follows the record.
+
+**P5, the conditional prediction: its window is open.**
+- **The author's decision.** On 13 December the project's author decided that this government counts as one the opposition formed "without Netanyahu's coalition", although it includes UTJ. This follows the 10 November addendum, which implicitly took a government formed by Eisenkot as the one that would test P5.
+- **The window.** The government was sworn in on 10 December. P5 is supported if Zini is dismissed by 8 February 2027, 60 days later. `[conjectural]`
+- **So far.** The prime minister's office announced on 12 December that Eisenkot had held his first meetings with Zini and the Mossad chief, Roman Gofman, on the Friday, 11 December. The statement "made no mention of firing either of them". Pressed by the Jerusalem Post, a spokesperson said Eisenkot "has not made up his mind on the issue and will grade both officials on their fitness to remain in office based on their actions from this point onward". `[press: JPost, 12 December, article 917943]` The same report repeats the 7 December account that, according to sources, both would eventually be dismissed. `[press, anonymous: JPost, 12 December, article 917943]`
+
+**P3 and P4: open.** Nothing new was found since the addendum of 10 December. `[search-lead]`

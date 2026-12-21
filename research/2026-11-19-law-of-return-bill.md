@@ -14,6 +14,7 @@
 - **Gaps.**
   - The 2021 judgment itself was not read.
   - The Israel Democracy Institute's analysis and survey, and the Pew Research Center survey, are known here only as the report describes them.
+  - Reading the 2021 judgment and the Institute's analysis and survey is tracked in issue 52, opened on 21 December 2026.
   - The new bill did not yet appear in the Knesset's open data when read on 19 November. The list of the 26th Knesset's bills then held 154 bills, last updated on 18 November.
   - Nor did it appear on 30 November, when the list held 541 bills, last updated that day: none is titled as an amendment to the Law of Return. The check was by title. `[attested: Knesset open data, bills of the 26th Knesset, read 30 November]`
   - Nor did it appear on 10 December, when the list held 779 bills, last updated on 9 December. None is titled as an amendment to the Law of Return. The check was by title. `[attested: Knesset open data, bills of the 26th Knesset, read 10 December]`

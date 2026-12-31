@@ -370,3 +370,97 @@ The four November reports were not among those read for the earlier addenda. The
   - The same report restates the 7 December account more firmly: that day, it says, sources told the Post "that both Zini and Gofman would eventually be dismissed". The 7 December report itself said only that Eisenkot "wants to replace" them. `[press, anonymous: JPost, 12 December, article 917943; 7 December, article 917387]` Both come from the same outlet, so the account is still a lead.
 
 **P3 and P4: open.** Nothing new was found since the addendum of 10 December. `[search-lead]`
+
+### Addendum, 31 December 2026: P3 and P4 recorded, and how P5 stands
+
+*Written on the evening of 31 December 2026, Israel time, at a check-in the project's author scheduled on 13 December. P3 and P4 resolve today. The predictions above are not edited.*
+
+**Sources read for this addendum.** Each was downloaded and read in full.
+- **Ynet** (ynetnews.com), which the network used for this check-in now reaches:
+  - a report of 3 November citing i24NEWS (article rjbsaippmg);
+  - Tova Zimuky, 8 November (sjajbe06ge);
+  - Meir Turgeman, 10 November (rjqix111azl);
+  - Itamar Eichner, analysis, 14 December (sj1100dz6e7e);
+  - Itamar Eichner and Elisha Ben Kimon, 29 December (sybswobzxe).
+- **The Jerusalem Post:**
+  - Jerusalem Post Staff, 1 November (article 913469);
+  - Keshet Neev and Sarah Ben-Nun, 4 November (913837);
+  - Sarah Ben-Nun, on the attorney general's speech of 9 December (917785), and 29 December (919718);
+  - Keshet Neev, 15 December (918271);
+  - Ben Caspit, 19 December (918703).
+- **The Knesset's open data,** read on 31 December: bill 2245597, and plenum vote 46914 with its results.
+
+**Tags.**
+- `[press: Ynet, date]` and `[press: JPost, date]` for reports.
+- `[press, anonymous: …]` where a report rests on unnamed sources.
+- `[press, analysis: …]` for a writer's own analysis.
+- `[attested: Knesset open data]` for the Knesset's records.
+
+**Gaps.**
+- The joint investigation team's own records were not read, and no decision by the attorney general to close the case or to open a criminal investigation was found.
+- The state's court response of 29 December was read only as the Jerusalem Post reports it.
+- The Times of Israel showed a bot check, and Israel National News and All Israel News are still blocked from this network, so their reports were not read.
+- No report on the investigation's progress dated after 17 November and before 29 December was found. `[search-lead]`
+
+**P3, the investigation: the attorney general's line is supported, on this note's readings of the reports.**
+- **The test** (section 5). Zini's line is supported if, by 31 December 2026, the joint investigation "formally extends to more than one MK", "recommends charges against any MK", or "the Shin Bet opens a security-grounds investigation of an MK". The attorney general's line is supported if, by that date, "at least one report on the investigation exists and none of those three things has happened".
+- **Reports exist,** in two outlets. They include Ynet's of 8 and 10 November, the Jerusalem Post's of 11, 13 and 17 November (articles 914628, 914800 and 915222), and its report of 29 December (919718).
+- **First condition: not met.**
+  - Before the predictions were written, the Shin Bet chief sought to question four senior Arab politicians under caution. The attorney general "has demanded evidence against the three other politicians before authorizing their questioning". As i24NEWS reported it, there was "broad agreement among officials involved in the case that substantial evidence exists concerning the unidentified lawmaker, who is expected to be questioned under caution". `[press: Ynet, 3 November, citing i24NEWS]`
+  - On 4 November a Joint List spokesperson confirmed that "Ayman Odeh is among the Arab party Knesset members suspected of receiving hundreds of thousands of shekels in foreign funding". `[press: JPost, 4 November, article 913837]`
+  - This note reads being reported as a suspect, before the predictions, as not a formal extension of the investigation. No report read says that questioning under caution was authorized for more than one MK, or for any. `[conjectural]`
+- **Second condition: not met.**
+  - No recommendation of charges against any MK was reported.
+  - The police assessment pointed the other way: the intelligence "does not establish suspicion of election-financing violations or security offenses". It adds that the assessment "does not necessarily end the examination of possible foreign involvement". `[press: Ynet, 10 November]`
+  - The Jerusalem Post reports that both parties' election appeals "point to an ongoing investigation into suspected foreign funding meant to influence the election". In the report's paraphrase, the state's response said that the position of the Shin Bet and police investigators "is that there is no reasonable suspicion that the results were skewed". `[press: JPost, 29 December, article 919718]`
+- **Third condition: not met, on this note's readings.** This is the closest of the three.
+  - **The evidence against it.**
+    - The attorney general "opposed categorically classifying the entire affair as a security investigation". `[press: Ynet, 8 November]`
+    - Her office was reported on 11 November not to accept the security classification. `[press: JPost, 11 November, article 914628]`
+    - No report read says that a security-grounds investigation of an MK was opened.
+  - **The evidence the other way.**
+    - The 13 November report, flagged in the 10 December addendum, says "The Shin Bet is investigating suspicions that a current Joint List member received thousands of shekels from Qatar". `[press: JPost, 13 November, article 914800]` A report of 1 November describes the same suspicion. `[press: JPost, 1 November, article 913469]` That the two describe one examination is this note's reading. `[conjectural]`
+    - According to N12, Justice Sohlberg had approved the Shin Bet's use of "technological and surveillance capabilities in the investigation against the officials". `[press: JPost, 3 November, article 913761, citing N12]`
+    - His statement used compromise wording, that the allegations "could have a security dimension". `[press: Ynet, 3 November]`
+  - **The two readings this result rests on.** Both were written after these reports were read.
+    - "Opens" means a security-grounds investigation formally opened after 5 November, when P3 was written. This reading was first recorded in the 10 December addendum.
+    - The attorney general's refusal of the security classification means that no security-grounds investigation was opened.
+  - A reader who counted the Shin Bet's own examination from late October as "a security-grounds investigation of an MK" would record Zini's line as supported. That examination involved surveillance tools the Central Elections Committee's chair approved, and an unnamed lawmaker. `[conjectural]`
+- **The result.**
+  - On the sources read and these readings, none of the three conditions happened by 31 December, and reports on the investigation exist. The attorney general's line is supported. `[conjectural]`
+  - P3 was recorded on 5 November, before it resolved. The readings that apply it to these reports are this note's, not P3's.
+
+**P4, the constraint: refuted, on the sources read.**
+- **The test** (section 5). P4 is supported if, by 31 December 2026, "the attorney general is dismissed, suspended or overridden in this matter, or the Shin Bet acts against her instructions in it, as reported by two outlets or an official record". It is refuted if "neither happens by that date".
+- **Neither happened.**
+  - None of the reports read, in either outlet, says that the attorney general was dismissed, suspended or overridden in this matter.
+  - She was still acting in office in December: on Wednesday 9 December she spoke at an Israel Bar Association event. `[press: JPost, article 917785]`
+- **Her refusals were not reported reversed.** These were the questioning of Arab lawmakers, the security classification, and, according to N12, the election-day wiretaps. `[press: Ynet, 8 November; JPost, 3 and 15 November, articles 913761 and 914987]` That they stood is inferred from that silence. `[conjectural]`
+- **No report read says the Shin Bet acted against her instructions.**
+  - Her office complained on 3 November of a delay in handing over materials, which came before the predictions.
+  - Ynet reports that she and Zini later met at Shin Bet headquarters and agreed to lower the temperature. "The following day, the Shin Bet began transferring investigative materials to police in stages." `[press: Ynet, 8 November]`
+- **The override instrument was repealed before it took effect.**
+  - The July 2026 law, which "would have allowed the government to disregard the attorney-general's legal opinions", was "scheduled to enter into force on January 1, 2027". `[press: JPost, 15 December, article 918271]`
+  - Its repeal passed 59 to 40 in a named vote on 15 December. `[attested: Knesset open data, plenum vote 46914 and its results]` The report calls this its final reading. `[press: JPost, 15 December, article 918271]`
+  - The record lists the repeal as passed in third reading, with a publication date of 16 December. `[attested: Knesset open data, bill 2245597, status 118]`
+- **What it may teach.** Section 5 gives a lesson only for P4 supported: that "the one remaining check by another state institution that the article names (H4) failed". This note reads the refutation as the converse: in this matter, and up to 31 December, that check, the attorney general, held. That reading was added on 31 December. `[conjectural]`
+  - H4 also names Zini's clumsiness as an obstacle. Nothing here tests that half.
+
+**P5, the conditional prediction: open. Its window runs to 8 February 2027.**
+- **Zini has not been dismissed,** on the sources read.
+- **14 December.** A Ynet analysis reports that Eisenkot's associates stressed "that no decision has been made to dismiss Zini". They called the names being floated as successors "pure speculation". The same analysis says: "The prevailing assessment in political and security circles is that Eisenkot is indeed inclined to replace Zini as head of the Shin Bet". `[press, analysis: Ynet, 14 December]` `[press, anonymous: Ynet, 14 December]`
+- **19 December.** The Jerusalem Post reports a plan to give Deputy Prime Minister Yoram Cohen, a former Shin Bet head, oversight of the intelligence agencies by legislation, "as the futures of Shin Bet chief David Zini and Mossad Director Roman Gofman remain in question". `[press: JPost, 19 December, article 918703]` It also reports that, before the government was sworn in, "two sources briefed on the matter said Eisenkot was determined to replace Zini and Gofman". `[press, anonymous: JPost, 19 December, article 918703]`
+- **29 December.** At Shin Bet headquarters, Eisenkot said: "I have confidence in the Shin Bet director and in the Shin Bet as a professional, nonpartisan organization that will fulfill its mission of thwarting terrorism and safeguarding democratic governance." `[press: Ynet, 29 December]`
+  - The same report quotes what he said earlier, after meeting President Trump: "David is an excellent field commander. I never said anything about him leaving or the Mossad director leaving. Each will be evaluated based on how he performs his duties." `[press: Ynet, 29 December]`
+  - Ynet reads this as "signaling that Zini's dismissal is not currently on the agenda". That is the outlet's reading. `[press: Ynet, 29 December]`
+- **Where P5 stands.** On the record of 29 December, a dismissal by 8 February looks less likely than the December reports from unnamed sources suggested. P5 resolves on that date. `[conjectural]`
+
+**Against "What each outcome would teach" (section 5).**
+- The first case needed P1 and P2 both refuted. P2 was supported on 30 November, so that case cannot hold.
+- What has happened instead:
+  - P1 is refuted.
+  - P2 is supported. The 30 November addendum called this evidence, not proof, for the article's intent claim (H1), and noted that the sources read say nothing of Netanyahu's own part in Likud's appeal.
+  - P3 supports the attorney general's line.
+  - P4 is refuted.
+- P1, P2 and P4 test H3, H1 and H4, the mechanism, intent and constraint claims. No prediction tests H2, the claim that Netanyahu controls the security agencies.
+- This note's reading, added on 31 December: the predictions give no single verdict on the article's claim. On H1 there is one piece of evidence from an act. On H4, in this matter, the constraint held. `[conjectural]`

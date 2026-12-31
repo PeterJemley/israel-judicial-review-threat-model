@@ -18,6 +18,7 @@
   - The new bill did not yet appear in the Knesset's open data when read on 19 November. The list of the 26th Knesset's bills then held 154 bills, last updated on 18 November.
   - Nor did it appear on 30 November, when the list held 541 bills, last updated that day: none is titled as an amendment to the Law of Return. The check was by title. `[attested: Knesset open data, bills of the 26th Knesset, read 30 November]`
   - Nor did it appear on 10 December, when the list held 779 bills, last updated on 9 December. None is titled as an amendment to the Law of Return. The check was by title. `[attested: Knesset open data, bills of the 26th Knesset, read 10 December]`
+  - On 31 December the list held 1,395 bills, and five are titled as amendments to the Law of Return (section 6, entry of 31 December). No bill on adding "according to halacha" is in the name of Limor Son Har-Melech, whom the report names as the Otzma Yehudit bill's sponsor. She is one of 18 sponsors of bill 2248222, on family members' rights. `[attested: Knesset open data, bills of the 26th Knesset and their sponsors, read 31 December]`
 
 ## 1. What the bill would do
 
@@ -100,3 +101,15 @@ None of these points is applied, and none is tested.
   - Like the 9 December report, it says the agreements grant "UTJ veto power over changes to religious affairs". `[press: JPost, 10 December, article 917786]`
   - Otzma Yehudit, the bill's sponsoring party, voted against the government, all seven of its members. So did the two sponsors of bill 2245722, Meir Porush and Elyakim Stark of UTJ. `[attested: Knesset open data, plenum vote 46858 and faction membership]`
   - The bill was not checked again in the Knesset's records for this entry; the last check was on 10 December (Gaps above).
+- **31 December 2026.** Source: the Knesset's open data, read that evening: its tables of bills, bill sponsors, persons and faction membership. Only the bills' titles were read. What each would change is not known here.
+  - **A bill whose title matches the reported change is now in the records, but from another party.**
+    - Bill 2245911, "Law of Return (Amendment – adding the word 'according to halacha')" (this note's rendering of the Hebrew title), is a private bill sponsored by Simcha Rothman of Religious Zionism. It was laid on the table for a preliminary reading and last updated on 15 December. `[attested: Knesset open data, bill 2245911, its sponsor and his faction, status 104]`
+    - Its title matches the four bills of the 25th Knesset listed in section 3, one of them Rothman's. `[attested: section 3 of this note]`
+    - The report of 17 November names Otzma Yehudit and Limor Son Har-Melech as the bill's sponsors. `[press: JPost, 17 November]` No bill on adding "according to halacha" is in her name; she is one of the 18 sponsors of bill 2248222 (below). Whether the report describes this bill, or one of hers not yet in the records, cannot be settled from titles. `[conjectural]`
+  - **Four other Law of Return bills,** each laid on the table for a preliminary reading. `[attested: Knesset open data, bills, their sponsors and the sponsors' factions, status 104]` The titles are this note's renderings of the Hebrew.
+    - Bill 2245906, "Law of Return (Amendment – narrowing those entitled to rights)": Simcha Rothman (Religious Zionism).
+    - Bill 2245735, "Law of Return (Amendment – rights of a grandchild of a Jew)": Zvi Mor (Religious Zionism; this note's transliteration).
+    - Bill 2248217, "Law of Return (Amendment – rights of family members)": Itamar Eitam (Religious Zionism; this note's transliteration).
+    - Bill 2248222, with the same title, has 18 sponsors, from Shas (6), Likud (4), Religious Zionism (4), Otzma Yehudit (3) and UTJ (1). Limor Son Har-Melech and Meir Porush are among them.
+  - **What this bears on (nothing applied).** Section 1 records that the Otzma bill, as reported, leaves the "grandchild clause" in place. The bills on a grandchild's and family members' rights may concern that clause, which would widen what this note's subject covers. The sponsors all belong to parties outside the government, except one co-sponsor of bill 2248222: Meir Porush of UTJ, who voted against the government on 10 December (entry of 13 December). `[conjectural]`
+  - Bill 2245722, "Population Registry (Amendment – definition of a Jew)", was still laid on the table for a preliminary reading, last updated on 23 November. `[attested: Knesset open data, bill 2245722, status 104]`
